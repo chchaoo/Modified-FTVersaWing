@@ -9,7 +9,7 @@ Based on the [Flite Test Versa Wing](https://www.flitetest.com/articles/ft-versa
 
 [![Plans](https://img.shields.io/badge/plans-DXF-e5484d)](plans/)
 [![Sheet](https://img.shields.io/badge/sheet-1200%20%C3%97%20900%20mm-2f81f7)](#at-a-glance)
-[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -72,4 +72,4 @@ The original FT Versa Wing was designed by [Flite Test](https://www.flitetest.co
 
 ## License
 
-[CC BY-NC-SA 4.0](LICENSE): build it, modify it and share it, with credit, not for commercial use, and under the same license. The original Versa Wing design remains the work of Flite Test; the license covers the modifications and the files in this repository.
+[AGPL-3.0](LICENSE) applies to original material that chchaoo has the right to license. The original Versa Wing design remains the work of Flite Test and is subject to its own terms.

@@ -9,7 +9,7 @@
 
 [![图纸](https://img.shields.io/badge/plans-DXF-e5484d)](plans/)
 [![板材](https://img.shields.io/badge/sheet-1200%20%C3%97%20900%20mm-2f81f7)](#基本参数)
-[![许可证](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
+[![许可证](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
 [English](README.md) · **简体中文**
 
@@ -72,4 +72,4 @@
 
 ## 许可证
 
-[CC BY-NC-SA 4.0](LICENSE)：可以自由制作、修改和分享，需要署名、不能商用，改版也要用同样的协议。原版 Versa Wing 的设计版权属于 Flite Test，本许可证只覆盖本仓库中的修改部分和文件。
+[AGPL-3.0](LICENSE) 适用于 chchaoo 有权授权的原创内容。原版 Versa Wing 设计归 Flite Test，适用其原有条款。
